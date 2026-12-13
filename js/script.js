@@ -83,7 +83,7 @@ const members = {
     runningMonth    :"December 26",
     previousMonth   :"November 26", // new addDecember link https://grabify.link/P0IBKC
     upComingMonth   :"January 1,2027",
-    runningMealRate :78,
+    runningMealRate :84,
 
 //Continue for mass calculating {"04/08/25-Cash":4550}    
     "01922362569":{
@@ -99,7 +99,7 @@ const members = {
         garage_cost     :0,
         running_payable :3378,//3512
         running_paid    :300,
-        running_meal    :8,
+        running_meal    :13,
 
         //deposit date
         depositDate: new Date("December 10, 2026").getDate(),
@@ -122,7 +122,7 @@ const members = {
         garage_cost     :0,
         running_payable :3690,//2514
         running_paid    :5000,
-        running_meal    :9,
+        running_meal    :14,
         // method calling
         depositDate: new Date("December 10, 2026").getDate(),
         preMonth,
@@ -143,7 +143,7 @@ const members = {
         garage_cost     :0,
         running_payable :4880,//00
         running_paid    :4000,
-        running_meal    :16,
+        running_meal    :26,
         // method calling
 		depositDate: new Date("December 10, 2026").getDate(),
         preMonth,
@@ -185,7 +185,7 @@ const members = {
         garage_cost     :0,
         running_payable :3722,//4433
         running_paid    :5000,
-        running_meal    :16,
+        running_meal    :26,
         // method calling
 		depositDate: new Date("December 10, 2026").getDate(),
         preMonth,
@@ -207,7 +207,7 @@ const members = {
         garage_cost     :0,
         running_payable :2102,
         running_paid    :500,
-        running_meal    :7,
+        running_meal    :10,
         // method calling
 		depositDate: new Date("December 10, 2026").getDate(),
         preMonth,
@@ -249,7 +249,7 @@ const members = {
         garage_cost     :0,
         running_payable :2240,//3488
         running_paid    :7000,
-        running_meal    :5,
+        running_meal    :11,
         // method calling
         depositDate: new Date("December 10, 2026").getDate(),
         preMonth,
@@ -271,7 +271,7 @@ const members = {
         garage_cost     :0,
         running_payable :2836,//0
         running_paid    :0,
-        running_meal    :15,
+        running_meal    :20,
         // method calling
 		depositDate: new Date("December 10, 2026").getDate(),
         preMonth,
@@ -292,8 +292,8 @@ const members = {
         stay_cost       :0,
         garage_cost     :0,
         running_payable :0,
-        running_paid    :0,
-        running_meal    :16,
+        running_paid    :2000,
+        running_meal    :26,
         // method calling
         preMonth,
         runningDiningCost,
