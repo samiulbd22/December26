@@ -93,13 +93,13 @@ const members = {
         post_payable        :2807,
         previous_paid       :4000,
         previous_dining_cost:1701,
-        payment             :{"01/12/26-bKash":300,}, //{"11/11/26-DBBL":2000,}
+        payment             :{"01/12/26-bKash":300,"11/12/26-DBBL":2000,"15/12/26-bKash":500}, //{"11/11/26-DBBL":2000,}
         // running month
         stay_cost       :2000,
         garage_cost     :0,
         running_payable :3378,//3512
         running_paid    :2800,
-        running_meal    :16,
+        running_meal    :17,
 
         //deposit date
         depositDate: new Date("December 10, 2026").getDate(),
@@ -116,13 +116,13 @@ const members = {
         post_payable        :815,
         previous_paid       :2500,
         previous_dining_cost:2205,
-        payment             :{"02/12/26-Cash":2000,}, //{"13/11/26-Cash":2000,}
+        payment             :{"02/12/26-Cash":2000,"13/12/26-Cash":3000}, //{"13/11/26-Cash":2000,}
         // running month{"04/08/25-Cash":4550}
         stay_cost       :2300,
         garage_cost     :0,
         running_payable :3690,//2514
         running_paid    :5000,
-        running_meal    :18,
+        running_meal    :19,
         // method calling
         depositDate: new Date("December 15, 2026").getDate(),
         preMonth,
@@ -137,13 +137,13 @@ const members = {
         post_payable        :3850,
         previous_paid       :7000,
         previous_dining_cost:3660,
-        payment             :undefined,//{"13/11/26-Cash":2000,}
+        payment             :{"07/12/26-Cash":4000,},//{"13/11/26-Cash":2000,}
         // running month
         stay_cost       :3500,
         garage_cost     :0,
         running_payable :4880,//00
         running_paid    :4000,
-        running_meal    :32,
+        running_meal    :34,
         // method calling
 		depositDate: new Date("December 10, 2026").getDate(),
         preMonth,
@@ -151,22 +151,22 @@ const members = {
         runningMonth,
         totalPayable
     },
-    "01581515641":{//01644377150
-        name:"Md. Joynal Hossain",
+    "01834648400":{//01644377150
+        name:"Rafiqul Islam Piyas",
         // join:"new",
         // pre-previous month list
-        post_payable        :1083,
-        previous_paid       :4000,
-        previous_dining_cost:3480,
+        post_payable        :2800,
+        previous_paid       :2800,
+        previous_dining_cost:0,
         payment             :undefined, //{"13/11/26-Cash":4000}
         // running month
-        stay_cost       :0,
+        stay_cost       :2800,
         garage_cost     :0,
         running_payable :0,//9050
         running_paid    :0,
-        running_meal    :0,
+        running_meal    :2,
         // method calling
-		//depositDate: new Date("December 10, 2026").getDate(),
+		depositDate: new Date("December 10, 2026").getDate(),
         preMonth,
         runningDiningCost,
         runningMonth,
@@ -179,13 +179,13 @@ const members = {
         post_payable        :492,
         previous_paid       :4000,
         previous_dining_cost:3360,
-        payment             :undefined,//{"04/11/26-Cash":1000,}
+        payment             :{"07/12/26-Cash":5000,},//{"04/11/26-Cash":1000,}
         // running month
         stay_cost       :3000,
         garage_cost     :0,
         running_payable :3722,//4433
         running_paid    :5000,
-        running_meal    :32,
+        running_meal    :34,
         // method calling
 		depositDate: new Date("December 15, 2026").getDate(),
         preMonth,
@@ -201,15 +201,15 @@ const members = {
         post_payable        :4352,
         previous_paid       :8500,
         previous_dining_cost:2580,//61
-        payment             :{"02/12/26-Cash":500,},//{"03/11/26-Cash":1000,}
+        payment             :{"02/12/26-Cash":500,"15/12/26-Cash":3000},//{"03/11/26-Cash":1000,}
         // running month
         stay_cost       :2800,
         garage_cost     :0,
         running_payable :2102,
         running_paid    :3500,
-        running_meal    :13,
+        running_meal    :14,
         // method calling
-		depositDate: new Date("December 10, 2026").getDate(),
+		depositDate: new Date("December 20, 2026").getDate(),
         preMonth,
         runningDiningCost,
         runningMonth,
@@ -243,13 +243,13 @@ const members = {
         post_payable        :5190,
         previous_paid       :9000,
         previous_dining_cost:1680,//60
-        payment             :undefined, // {"04/11/26-Cash":6000,}
+        payment             :{"10/12/26-Cash":7000,}, // {"04/11/26-Cash":6000,}
         // running month {"02/07/26-Cash":500}
         stay_cost       :3500,
         garage_cost     :0,
         running_payable :2240,//3488
         running_paid    :7000,
-        running_meal    :14,
+        running_meal    :15,
         // method calling
         depositDate: new Date("December 31, 2026").getDate(),
         preMonth,
@@ -265,7 +265,7 @@ const members = {
         post_payable        :1481,
         previous_paid       :3590,
         previous_dining_cost:1575,
-        payment             :undefined,//{"18/11/26-Cash":2000,}
+        payment             :{"15/12/26-Cash":2000,},//{"18/11/26-Cash":2000,}
         // running month
         stay_cost       :2500,
         garage_cost     :0,
@@ -287,12 +287,12 @@ const members = {
         post_payable        :0,
         previous_paid       :0,
         previous_dining_cost:0,
-        payment             :undefined,
+        payment             :{"10/12/26-Cash":1500,"16/12/26-Cash":1500,"17/12/26-Cash":500,},
         // running month
         stay_cost       :0,
         garage_cost     :0,
         running_payable :0,
-        running_paid    :3500,
+        running_paid    :4000,
         running_meal    :32,
         // method calling
         preMonth,
@@ -534,7 +534,7 @@ function opener(){
     if(memberNumber.length  === 11){
         if( memberNumber    === "01639523533" 
          || memberNumber    === "01922362569"   || memberNumber === "01797816501"
-         || memberNumber    === "01780608997"   || memberNumber === "01581515641"
+         || memberNumber    === "01780608997"   || memberNumber === "01834648400"
          || memberNumber    === "01537664564"   || memberNumber === "01518924243"
          ||memberNumber     ==="01818334194"    || memberNumber === "01821245430"||
             memberNumber    === "01934147404"   ||memberNumber  ==="01953722448"){
@@ -746,11 +746,11 @@ function opener(){
                                                 <td>${members["01818334194"].runningMonth().diningDue}</td>
                                             </tr>
 					                        <tr>
-                                                <td>${members["01581515641"].name}</td>
-                                                <td>${members["01581515641"].runningDiningCost()}</td>
-                                                <td>${members["01581515641"].runningMonth().diningAdd}</td>
-                                                <td class="getMeals">${members["01581515641"].runningMonth().remainDining}</td>
-                                                <td>${members["01581515641"].runningMonth().diningDue}</td>
+                                                <td>${members["01834648400"].name}</td>
+                                                <td>${members["01834648400"].runningDiningCost()}</td>
+                                                <td>${members["01834648400"].runningMonth().diningAdd}</td>
+                                                <td class="getMeals">${members["01834648400"].runningMonth().remainDining}</td>
+                                                <td>${members["01834648400"].runningMonth().diningDue}</td>
                                             </tr>
                                             <tr>
                                                 <td>${members["01639523533"].name}</td>
@@ -808,11 +808,11 @@ function opener(){
                                             </tr>
                                             
                                             <tr>
-                                                <th>${members["01581515641"].name}</th>
-                                                <td class="payable">${members["01581515641"].totalPayable()}</td>
-                                                <td class="paid-me">${members["01581515641"].running_paid}</td>
-                                                <td class="dining-me">${members["01581515641"].runningDiningCost()}</td>
-                                                <td class="due-me">${members["01581515641"].runningMonth().diningDue}</td>
+                                                <th>${members["01834648400"].name}</th>
+                                                <td class="payable">${members["01834648400"].totalPayable()}</td>
+                                                <td class="paid-me">${members["01834648400"].running_paid}</td>
+                                                <td class="dining-me">${members["01834648400"].runningDiningCost()}</td>
+                                                <td class="due-me">${members["01834648400"].runningMonth().diningDue}</td>
                                             </tr>
                                             <tr>
                                                 <th>${members["01537664564"].name}</th>
@@ -944,20 +944,20 @@ function dueScheduleCall(){
             }
     }
     //Rashed
-    if(members["01581515641"].depositDate){
+    if(members["01834648400"].depositDate){
 
-        if(members['01581515641'].depositDate > timeCurrent){
+        if(members['01834648400'].depositDate > timeCurrent){
                             
             text = text + `<tr>
-                <td style='font-size:10px'>${members["01581515641"].name}</td>
-                <td colspan="3"><strong>${members['01581515641'].depositDate-timeCurrent}</strong> <b style='font-size:12px'>দিন পর পরিশোধ করতে হবে</b></td>
-                <td><strong>${members["01581515641"].runningMonth().diningDue+500}</strong></td>
+                <td style='font-size:10px'>${members["01834648400"].name}</td>
+                <td colspan="3"><strong>${members['01834648400'].depositDate-timeCurrent}</strong> <b style='font-size:12px'>দিন পর পরিশোধ করতে হবে</b></td>
+                <td><strong>${members["01834648400"].runningMonth().diningDue+500}</strong></td>
             </tr>`;
         }else{
                 text = text + `<tr>
-                    <td style='font-size:10px'>${members["01581515641"].name}</td>
-                    <td colspan="3"> <strong>${members['01581515641'].depositDate-timeCurrent}</strong> <b style='color:red; font-size:12px'> দিন পরও  পরিশোধ হয় নি</b></td>
-                    <td><strong>${members["01581515641"].runningMonth().diningDue+500}</strong></td>
+                    <td style='font-size:10px'>${members["01834648400"].name}</td>
+                    <td colspan="3"> <strong>${members['01834648400'].depositDate-timeCurrent}</strong> <b style='color:red; font-size:12px'> দিন পরও  পরিশোধ হয় নি</b></td>
+                    <td><strong>${members["01834648400"].runningMonth().diningDue+500}</strong></td>
                 </tr>`;
             }
     }
