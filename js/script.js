@@ -209,7 +209,7 @@ const members = {
         running_paid    :4000,
         running_meal    :19,
         // method calling
-		depositDate: new Date("December 20, 2026").getDate(),
+		depositDate: new Date("December 31, 2026").getDate(),
         preMonth,
         runningDiningCost,
         runningMonth,
